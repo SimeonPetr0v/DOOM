@@ -1,0 +1,1 @@
+Patched from previous better version: slower movement, lower sensitivity, smarter AI, pathfinding, scarier zombie enemies.

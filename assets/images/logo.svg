@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="160" viewBox="0 0 512 160">
+<rect width="512" height="160" fill="#0d0d11"/>
+<rect x="12" y="12" width="488" height="136" rx="18" fill="#1a1a24" stroke="#ff6a3d" stroke-width="4"/>
+<text x="256" y="76" text-anchor="middle" font-family="Arial Black, Arial" font-size="46" fill="#ffb08f">INFERNAL</text>
+<text x="256" y="122" text-anchor="middle" font-family="Arial Black, Arial" font-size="54" fill="#ff6a3d">BREACH</text>
+</svg>

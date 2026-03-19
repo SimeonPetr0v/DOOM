@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Infernal Breach</title>
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <div id="menu" class="overlay visible">
+    <div class="card">
+      <img src="./assets/images/logo.svg" alt="Infernal Breach" class="logo" />
+      <h1>Infernal Breach</h1>
+      <p>
+        A legal DOOM-inspired raycasting shooter demo built with plain HTML, CSS, and JavaScript.
+      </p>
+      <div class="controls">
+        <div><strong>Move:</strong> WASD / Arrow Keys</div>
+        <div><strong>Look:</strong> Mouse</div>
+        <div><strong>Shoot:</strong> Left Click / Space</div>
+        <div><strong>Interact:</strong> E</div>
+        <div><strong>Restart:</strong> R</div>
+        <div><strong>Pause:</strong> Esc</div>
+      </div>
+      <button id="startButton">Start Game</button>
+      <p class="small">This project uses original placeholder art, sounds, and music.</p>
+    </div>
+  </div>
+
+  <canvas id="gameCanvas"></canvas>
+
+  <div id="hud">
+    <div class="hud-left">
+      <div id="health">HEALTH 100</div>
+      <div id="armor">ARMOR 25</div>
+      <div id="ammo">AMMO 32</div>
+    </div>
+    <div class="hud-center">
+      <div id="statusText">Clear the facility.</div>
+    </div>
+    <div class="hud-right">
+      <div id="kills">KILLS 0/0</div>
+      <div id="keys">KEYCARD NO</div>
+      <div id="fps">FPS 0</div>
+    </div>
+    <div id="crosshair"></div>
+    <div id="damageFlash"></div>
+    <div id="weaponLayer">
+      <img id="weaponSprite" src="./assets/images/weapon.svg" alt="Weapon" />
+      <div id="muzzleFlash"></div>
+    </div>
+  </div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
